@@ -1,0 +1,53 @@
+# Java
+*.class
+*.jar
+*.war
+target/
+build/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Node.js and React
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+secrets/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+logs/
+
+# Local databases
+*.db
+*.sqlite
+*.mv.db
+*.trace.db
+postgres-data/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
